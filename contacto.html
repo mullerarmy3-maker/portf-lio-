@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Armindo Alferes - Contacto</title>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;800&family=DM+Sans:wght@400;500&display=swap">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+    <input type="checkbox" id="tema" aria-label="Mudar entre tema claro e escuro">
+    <header>
+        <a class="logo" href="index.html">Armindo A.</a>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="habilidades.html">Habilidades</a>
+            <a href="projetos.html">Projectos</a>
+            <a href="contacto.html">Contacto</a>
+            <label class="tema" for="tema" title="Mudar tema"></label>
+        </nav>
+    </header>
+
+    <main>
+        <section id="contacto" class="vista contacto">
+            <h2>Vamos trabalhar juntos?</h2>
+
+            <!-- REQUISITO 1.IV: Formulário simples -->
+            <form action="#" method="post">
+                <label for="nome">Nome:</label><br>
+                <input type="text" id="nome" name="nome" required><br><br>
+
+                <label for="email">Email:</label><br>
+                <input type="email" id="email" name="email" required><br><br>
+
+                <label for="mensagem">Mensagem:</label><br>
+                <textarea id="mensagem" name="mensagem" rows="4" required></textarea><br><br>
+
+                <button type="submit" class="btn">Enviar Mensagem</button>
+            </form>
+
+            <hr>
+
+
+            <h3>Horário de Disponibilidade</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Dia da Semana</th>
+                        <th>Período da Manhã</th>
+                        <th>Período da Tarde</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Segunda a Quarta</td>
+                        <td>08:00 - 12:00</td>
+                        <td>14:00 - 17:00</td>
+                    </tr>
+                    <tr>
+                        <td>Quinta e Sexta</td>
+                        <td>08:00 - 12:00</td>
+                        <td>14:00 - 16:30</td>
+                    </tr>
+                    <tr>
+                        <td>Sábado</td>
+                        <td>09:00 - 12:00</td>
+                        <td>Indisponível</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <hr>
+            <div class="btns">
+                <a class="btn" href="mailto:mullerarmy3@gmail.com">Enviar email</a>
+                <a class="btn alt" href="https://wa.me/258833044643" target="_blank">WhatsApp</a>
+            </div>
+        </section>
+    </main>
